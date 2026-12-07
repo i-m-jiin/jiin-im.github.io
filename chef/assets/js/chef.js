@@ -10,7 +10,7 @@ if (copyButton && citation && copyStatus) {
   copyButton.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(citation.textContent.trim());
-      copyStatus.textContent = "Provisional citation copied.";
+      copyStatus.textContent = "BibTeX copied.";
     } catch {
       // Clipboard access may be denied, or unavailable outside HTTPS/localhost.
       const selection = window.getSelection();
