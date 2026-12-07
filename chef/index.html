@@ -1,187 +1,133 @@
 <!DOCTYPE html>
-<!-- Adapted from Academic Project Page Template (Eliahu Horwitz) and Nerfies.
-     Website adaptation: CC BY-SA 4.0. See LICENSE.md for attribution. -->
+<!-- CheF project page. Source attribution and license notices are retained in LICENSE.md.
+     Typography and visual styling follow the TrustCLIP reference.
+     This standalone project document loads no shared homepage scripts. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CheF | Chebyshev Differential Flows</title>
-  <meta name="description" content="Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance. Jiin Im, Sisung Liu, Je Hyeong Hong. NeurIPS 2026. Materials coming soon.">
+  <title>CheF: Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance</title>
+  <meta name="description" content="Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance. Jiin Im, Sisung Liu, Je Hyeong Hong. Hanyang University. NeurIPS 2026.">
   <meta name="author" content="Jiin Im, Sisung Liu, Je Hyeong Hong">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CheF: Chebyshev Differential Flows">
-  <meta property="og:description" content="Shape Matching and Interpolation with Endpoint Guidance. Hanyang University · NeurIPS 2026. Materials coming soon.">
+  <meta property="og:description" content="Shape Matching and Interpolation with Endpoint Guidance. Hanyang University · NeurIPS 2026.">
+  <meta name="citation_title" content="Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance">
+  <meta name="citation_author" content="Im, Jiin">
+  <meta name="citation_author" content="Liu, Sisung">
+  <meta name="citation_author" content="Hong, Je Hyeong">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.07245">
+  <link rel="license" href="./LICENSE.md">
   <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/vendor/bulma.min.css">
+  <link rel="preload" href="./assets/fonts/NotoSans-700.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./assets/css/chef.css">
   <script src="./assets/js/chef.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="topbar page-width">
-    <a class="home-link" href="../">Jiin Im</a>
-    <a class="topbar-link" href="#bibtex">Citation</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="page-header">
+  <h1>CheF: Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance</h1>
+  <p class="authors"><span><a href="../">Jiin Im</a>,</span> <span><a href="https://sisung-liu-main.vercel.app/" target="_blank" rel="noopener noreferrer">Sisung Liu</a>,</span> <span><a href="https://sail.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer">Je Hyeong Hong</a><sup aria-label="Corresponding author">†</sup></span></p>
+  <p class="affiliations">Hanyang University</p>
+  <p class="venue">NeurIPS 2026</p>
+  <p class="author-note">† Corresponding author</p>
+  <div class="resource-links" aria-label="Project resources">
+    <a class="resource-button" href="https://arxiv.org/pdf/2612.07245" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M3.8423 0a1.0037 1.0037 0 0 0-.922.6078c-.1536.3687-.0438.6275.2938 1.1113l6.9185 8.3597-1.0223 1.1058a1.0393 1.0393 0 0 0 .003 1.4229l1.2292 1.3135-5.4391 6.4444c-.2803.299-.4538.823-.2971 1.1986a1.0253 1.0253 0 0 0 .9585.635.9133.9133 0 0 0 .6891-.3405l5.783-6.126 7.4902 8.0051a.8527.8527 0 0 0 .6835.2597.9575.9575 0 0 0 .8777-.6138c.1577-.377-.017-.7502-.306-1.1407l-7.0518-8.3418 1.0632-1.13a.9626.9626 0 0 0 .0089-1.3165L4.6336.4639s-.3733-.4535-.768-.463zm0 .272h.0166c.2179.0052.4874.2715.5644.3639l.005.006.0052.0055 10.169 10.9905a.6915.6915 0 0 1-.0072.945l-1.0666 1.133-1.4982-1.7724-8.5994-10.39c-.3286-.472-.352-.6183-.2592-.841a.7307.7307 0 0 1 .6704-.4401Zm14.341 1.5701a.877.877 0 0 0-.6554.2418l-5.6962 6.1584 1.6944 1.8319 5.3089-6.5138c.3251-.4335.479-.6603.3247-1.0292a1.1205 1.1205 0 0 0-.9763-.689zm-7.6557 12.2823 1.3186 1.4135-5.7864 6.1295a.6494.6494 0 0 1-.4959.26.7516.7516 0 0 1-.706-.4669c-.1119-.2682.0359-.6864.2442-.9083l.0051-.0055.0047-.0055z"></path></svg><span>arXiv</span></a>
+
+    <!-- Code URL is intentionally unset until the repository is released. -->
+    <button class="resource-button code-placeholder" type="button" disabled><svg class="brand-icon" viewBox="0 0 496 512" aria-hidden="true" focusable="false" fill="currentColor"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg><span>Code</span></button>
   </div>
+</header>
+<main id="main">
+<section id="abstract" class="paper-section text-section" aria-labelledby="abstract-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="abstract-title">Abstract</h2>
+  <div class="abstract-text"><p>When only endpoint shapes are observed, dense correspondence specifies where source points should arrive but leaves the intermediate trajectory underconstrained. Temporal rigidity can guide this trajectory but can also interfere with endpoint fitting when reaching the target requires local stretch or shear. To guide the trajectory while allowing the deformation required at the endpoint, we propose Chebyshev Differential Flows (CheF), an unsupervised framework for joint shape matching and interpolation. Guided by a spectral correspondence estimate, CheF represents per-face Jacobian trajectories with low-order shifted Chebyshev polynomials. The endpoint deformation depends only on the sum of the odd-order coefficients, so coefficient changes that preserve this sum can yield different interior paths. To guide the choice among these paths, we introduce an endpoint-conditioned metric trend that regularizes how local stretch and shear evolve toward their predicted endpoint values. Alternatively, for temporal as-rigid-as-possible (ARAP) regularization, we project the energy gradient onto the subspace of coefficient changes that preserve the odd-order sum. CheF achieves competitive correspondence accuracy on near-isometric and non-isometric benchmarks and improves interpolation accuracy on sequences with ground-truth intermediate shapes. Our ablation study shows that projecting the temporal ARAP gradient reduces endpoint drift under an isolated update and improves correspondence accuracy over unprojected ARAP.</p></div>
+</section>
 
-  <header class="hero publication-header">
-    <div class="hero-body">
-      <div class="container has-text-centered">
-        <p class="project-name">CheF</p>
-        <h1 class="title publication-title">Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance</h1>
-        <p class="publication-authors"><a href="../">Jiin Im</a><span class="author-separator">,</span> Sisung Liu<span class="author-separator">,</span> Je Hyeong Hong</p>
-        <p class="affiliation">Hanyang University</p>
-        <p class="conference">NeurIPS 2026</p>
+<section id="intuition" class="paper-section" aria-labelledby="intuition-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="intuition-title">Key Intuition</h2>
+  <p class="section-intro">The endpoint deformation depends on the odd-order coefficient sum. Even-order modes can reshape the interior path without changing the endpoints.</p><figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/odd-even.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open odd even figure PDF in a new tab">
+      <img src="./assets/images/odd-even.webp" srcset="./assets/images/odd-even-1200.webp 1200w, ./assets/images/odd-even.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="1365" loading="lazy" decoding="async" alt="Odd plus even modes versus only odd modes: the endpoint poses agree while intermediate distortions are highlighted by red insets. Original SA sigma labels are 0.37 and 1.52.">
+    </a><figcaption>Removing the even-order modes preserves the endpoints but degrades the intermediate geometry. Red insets highlight the differences in this example.</figcaption>
+  </figure>
+  <div class="intuition-example"><figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/teaser.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open teaser figure PDF in a new tab">
+      <img src="./assets/images/teaser.webp" srcset="./assets/images/teaser-1200.webp 1200w, ./assets/images/teaser.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="1117" fetchpriority="high" alt="Hippo-to-horse deformation. Rows compare an irregular trajectory without temporal ARAP, endpoint mismatch with temporal ARAP, and a smooth trajectory with endpoint protection. Original colors, labels, and annotations are retained.">
+    </a><figcaption>Given two endpoint shapes, CheF jointly estimates dense correspondence and a continuous deformation trajectory. Endpoint protection allows temporal regularization to smooth the trajectory while reducing interference with target alignment.</figcaption>
+  </figure></div>
+</section>
 
-        <!-- TODO(resources): Replace each disabled button with an <a> once its
-             actual URL/file is provided. Use ./assets/pdfs/... for local PDFs. -->
-        <div class="publication-links" aria-label="Project resources" aria-describedby="resource-status">
-          <button class="button resource-button" type="button" disabled><svg aria-hidden="true"><use href="./assets/icons.svg#paper"></use></svg><span>Paper</span></button>
-          <button class="button resource-button" type="button" disabled><svg aria-hidden="true"><use href="./assets/icons.svg#code"></use></svg><span>Code</span></button>
-          <button class="button resource-button" type="button" disabled><svg aria-hidden="true"><use href="./assets/icons.svg#poster"></use></svg><span>Poster</span></button>
-          <button class="button resource-button" type="button" disabled><svg aria-hidden="true"><use href="./assets/icons.svg#video"></use></svg><span>Video</span></button>
-        </div>
-        <p id="resource-status" class="resource-status">Paper, code, poster &amp; video coming soon.</p>
-      </div>
-    </div>
-  </header>
+<section id="method" class="paper-section" aria-labelledby="method-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="method-title">Method Overview</h2>
+  <figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/method-overview.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open method overview figure PDF in a new tab">
+      <img src="./assets/images/method-overview.webp" srcset="./assets/images/method-overview-1200.webp 1200w, ./assets/images/method-overview.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="646" loading="lazy" decoding="async" alt="CheF pipeline: a shared feature extractor estimates soft correspondence; endpoint guidance feeds a coefficient generator; shifted Chebyshev coefficients define per-face Jacobian trajectories; a Poisson solver reconstructs the shapes.">
+    </a>
+  </figure><div class="method-explanation">
+    <p><strong>Endpoint guidance.</strong> Soft correspondence pulls the target onto the source topology to obtain per-face deformation cues.</p>
+    <p><strong>Chebyshev differential flows.</strong> Shifted Chebyshev coefficients define continuous per-face Jacobian trajectories.</p>
+    <p><strong>Continuous shape reconstruction.</strong> Poisson integration reconstructs shapes from Jacobians at arbitrary times.</p>
+    <p><strong>Endpoint-aware trajectory regularization.</strong> The endpoint-conditioned metric trend guides local stretch and shear toward their predicted endpoint values. Alternatively, temporal ARAP gradients are projected onto endpoint-preserving coefficient directions.</p>
+  </div><p class="limitation"><strong>Limitation.</strong> Fixed source connectivity restricts interpolation to topology-preserving deformations.</p>
+</section>
 
-  <main id="main">
-    <section id="teaser" class="teaser page-width" aria-labelledby="teaser-title">
-      <h2 id="teaser-title" class="sr-only">Teaser</h2>
-      <figure>
-        <!-- TODO(teaser): Replace the placeholder with the approved figure or video. -->
-        <div class="media-placeholder teaser-placeholder">
-          <span class="placeholder-tag">Placeholder</span>
-          <img src="./assets/images/figure-placeholder.svg" width="96" height="72" alt="" aria-hidden="true">
-          <p class="placeholder-title">Teaser</p>
-          <p>Project overview figure or video coming soon.</p>
-        </div>
-        <figcaption>Research materials are being prepared. All figure and viewer areas below are placeholders.</figcaption>
-      </figure>
-    </section>
+<section id="matching" class="paper-section" aria-labelledby="matching-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="matching-title">Shape Matching</h2>
+  <p class="section-intro">Dense correspondence across near-isometric and non-isometric shapes.</p><figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/shape-matching.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open shape matching figure PDF in a new tab">
+      <img src="./assets/images/shape-matching.webp" srcset="./assets/images/shape-matching-1200.webp 1200w, ./assets/images/shape-matching.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="601" loading="lazy" decoding="async" alt="Texture transfer visualizes predicted dense correspondence on FAUST, SCAPE, SHREC19, SMAL, and DT4D-inter. Original textures, labels, and shape pairs are preserved.">
+    </a><figcaption>Texture transfer visualizes the predicted dense correspondences across the five benchmark groups shown above.</figcaption>
+  </figure>
+</section>
 
-    <nav class="section-nav" aria-label="On this page">
-      <div class="page-width nav-links">
-        <a href="#abstract">Abstract</a>
-        <a href="#interpolation">Interpolation</a>
-        <a href="#matching">Matching</a>
-        <a href="#mesh">Mesh viewer</a>
-        <a href="#method">Method</a>
-        <a href="#bibtex">BibTeX</a>
-      </div>
-    </nav>
+<section id="interpolation" class="paper-section" aria-labelledby="interpolation-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="interpolation-title">Shape Interpolation</h2>
+  <p class="section-intro">Joint shape matching and interpolation on DeformingThings4D.</p><figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/shape-interpolation.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open shape interpolation figure PDF in a new tab">
+      <img src="./assets/images/shape-interpolation.webp" srcset="./assets/images/shape-interpolation-1200.webp 1200w, ./assets/images/shape-interpolation.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="1501" loading="lazy" decoding="async" alt="Elephant interpolation: rows show ground truth, Spectral Meets Spatial (SMS), and CheF, with four intermediate shapes in each row.">
+    </a><figcaption>Ground-truth intermediate geometry is used for evaluation. The comparison shows ground truth, SMS, and CheF (Ours).</figcaption>
+  </figure>
+</section>
 
-    <section id="abstract" class="section soft-section" aria-labelledby="abstract-title">
-      <div class="text-width">
-        <h2 id="abstract-title" class="title is-3 section-title">Abstract</h2>
-        <!-- TODO(abstract): Insert the author-approved abstract verbatim. -->
-        <div class="text-placeholder">
-          <span class="placeholder-label">Placeholder</span>
-          <p>The abstract will be added when the final paper content is available.</p>
-        </div>
-      </div>
-    </section>
+<section id="ablation" class="paper-section" aria-labelledby="ablation-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="ablation-title">Polynomial Basis Ablation</h2>
+  <figure class="research-figure">
+    <a class="figure-link" href="./assets/pdfs/figures/polynomial-ablation.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open polynomial ablation figure PDF in a new tab">
+      <img src="./assets/images/polynomial-ablation.webp" srcset="./assets/images/polynomial-ablation-1200.webp 1200w, ./assets/images/polynomial-ablation.webp 2400w" sizes="(max-width: 640px) calc(100vw - 36px), (max-width: 1000px) calc(100vw - 48px), 952px" width="2400" height="916" loading="lazy" decoding="async" alt="Comparison of Chebyshev, monomial, and Legendre temporal bases. A red inset highlights distortion around the head in the monomial example.">
+    </a><figcaption>Qualitative comparison of Chebyshev, monomial, and Legendre temporal bases under the metric trend objective.</figcaption>
+  </figure>
+</section>
 
-    <section id="interpolation" class="section" aria-labelledby="interpolation-title">
-      <div class="page-width">
-        <h2 id="interpolation-title" class="title is-3 section-title">Shape Interpolation</h2>
-        <p class="section-intro">Placeholder for the interpolation sequence and its accompanying description.</p>
-        <figure>
-          <!-- TODO(interpolation): Replace this entire frame with the final figure/video. -->
-          <div class="media-placeholder sequence-placeholder">
-            <span class="placeholder-tag">Placeholder</span>
-            <div class="sequence-grid" aria-hidden="true"><div><span>Source</span></div><div><span>Intermediate shapes</span></div><div><span>Target</span></div></div>
-            <p>Interpolation figure or video coming soon.</p>
-          </div>
-          <figcaption>Sequence placeholder · No interpolation results are displayed.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="matching" class="section soft-section" aria-labelledby="matching-title">
-      <div class="page-width">
-        <h2 id="matching-title" class="title is-3 section-title">Shape Matching</h2>
-        <p class="section-intro">Placeholder for shape correspondence visualizations and their captions.</p>
-        <figure>
-          <!-- TODO(matching): Replace with the approved correspondence visualization. -->
-          <div class="media-placeholder matching-placeholder">
-            <span class="placeholder-tag">Placeholder</span>
-            <div class="matching-grid" aria-hidden="true"><div>Source shape</div><div>Target shape</div></div>
-            <p>Shape matching figure coming soon.</p>
-          </div>
-          <figcaption>Correspondence placeholder · No matching results are displayed.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="mesh" class="section" aria-labelledby="mesh-title">
-      <div class="page-width">
-        <h2 id="mesh-title" class="title is-3 section-title">Interactive Mesh Visualization</h2>
-        <p class="section-intro" id="mesh-status">Viewer placeholder. Interactive visualization will be added when the mesh assets are available.</p>
-        <div class="mesh-viewer" aria-describedby="mesh-status">
-          <div class="viewer-toolbar">
-            <span class="placeholder-label">Meshes pending</span>
-            <div class="viewer-controls"><button class="button" type="button" disabled>Reset view</button><button class="button" type="button" disabled>Wireframe</button></div>
-          </div>
-          <!-- TODO(mesh): Implement the viewer here after formats, meshes and
-               correspondence/time metadata have been provided. No demo meshes. -->
-          <div class="viewer-empty">
-            <svg class="mesh-icon" aria-hidden="true"><use href="./assets/icons.svg#cube"></use></svg>
-            <p class="placeholder-title">Mesh viewer coming soon</p>
-            <p>No mesh data loaded.</p>
-          </div>
-          <div class="viewer-footer">Placeholder · Rotation, zoom and display controls are not enabled yet.</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="method" class="section soft-section" aria-labelledby="method-title">
-      <div class="page-width">
-        <h2 id="method-title" class="title is-3 section-title">Method Overview</h2>
-        <p class="section-intro">Placeholder for the method diagram and its author-provided explanation.</p>
-        <figure>
-          <!-- TODO(method): Replace with the final method diagram and caption. -->
-          <div class="media-placeholder method-placeholder">
-            <span class="placeholder-tag">Placeholder</span>
-            <img src="./assets/images/figure-placeholder.svg" width="96" height="72" alt="" aria-hidden="true" loading="lazy">
-            <p class="placeholder-title">Method diagram</p>
-            <p>Overview figure and description coming soon.</p>
-          </div>
-        </figure>
-      </div>
-    </section>
-
-    <section id="bibtex" class="section" aria-labelledby="bibtex-title">
-      <div class="text-width">
-        <div class="bibtex-header"><h2 id="bibtex-title" class="title is-3">BibTeX</h2><button id="copy-bibtex" class="button copy-button" type="button" hidden>Copy draft</button></div>
-        <p class="citation-note">Provisional citation based on the supplied paper information. Final bibliographic details will be added later.</p>
-        <!-- TODO(bibtex): Replace with the final publisher-provided citation. -->
-        <pre tabindex="0" aria-label="Provisional BibTeX citation"><code id="bibtex-code">@inproceedings{im2026chef,
-  title     = {Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance},
-  author    = {Im, Jiin and Liu, Sisung and Hong, Je Hyeong},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+<section id="bibtex" class="paper-section text-section" aria-labelledby="bibtex-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="bibtex-title">BibTeX</h2>
+  <div class="citation-toolbar"><button id="copy-bibtex" class="copy-button" type="button" hidden>Copy BibTeX</button></div>
+    <pre tabindex="0" aria-label="BibTeX citation"><code id="bibtex-code">@inproceedings{im2026chef,
+  title         = {Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance},
+  author        = {Im, Jiin and Liu, Sisung and Hong, Je Hyeong},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2026},
+  eprint        = {2612.07245},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.07245}
 }</code></pre>
-        <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
-      </div>
-    </section>
+    <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+</section>
 
-    <section id="acknowledgements" class="section acknowledgements" aria-labelledby="acknowledgements-title">
-      <div class="text-width">
-        <h2 id="acknowledgements-title" class="title is-3 section-title">Acknowledgements</h2>
-        <!-- TODO(acknowledgements): Insert approved funding and credit text. -->
-        <div class="text-placeholder"><span class="placeholder-label">Placeholder</span><p>Acknowledgements and funding information will be added here.</p></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="text-width has-text-centered">
-      <p>This page was adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a> by Eliahu Horwitz, which was adopted from the <a href="https://nerfies.github.io/">Nerfies</a> project page.</p>
-      <p>This website adaptation is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. <a href="./LICENSE.md">Credits &amp; license details</a>.</p>
-      <p class="footer-home"><a href="../">Jiin Im · Homepage</a></p>
-    </div>
-  </footer>
+<section id="acknowledgements" class="paper-section text-section" aria-labelledby="acknowledgements-title">
+  <div class="section-divider" aria-hidden="true"></div>
+  <h2 id="acknowledgements-title">Acknowledgements</h2>
+  <p class="acknowledgements">Supported by NRF (MSIT, RS-2026-25486241, 50%; RS-2022-NR070832, 25%), IITP (MSIT, IITP-(2025)-RS-2023-00253914, 25%), and Hanyang University (HY202500000003991).</p>
+</section>
+</main>
 </body>
 </html>
